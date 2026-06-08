@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="copy.css">
+</head>
+<body>
+    <header class="header">
+        <input type="checkbox" class="header__checkbox" id="open-menu">
+        <label for="open-menu" class="header__open-nav-btn" role="button">=</label>
+        <div class="header__logo-cont">
+        </div>
+        <nav class="header__nav">
+            <ul class="header__nav-list">
+                <li class="header__nav-item"><a href="#profile">About</a></li>
+                <li class="header__nav-item"><a href="#Portfolio">Portfolio</a></li>
+                <li class="header__nav-item"><a href="#CONTACT">Contact</a></li>
+                <li class="header__nav-item"><a href="cv-guido-carballo.pdf" target="_blank">Mi CV</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="profile" id="profile">
+    <div class="profile__wrapper">
+
+        <div class="profile__data-cont">
+            <div class="profile-data">
+
+                <div class="profile__desc">
+                    <h1>Hola,<br> Soy Guido</h1>
+                    <p>
+                        Soy un estudiante de desarrollo de software, tengo 21 años, vivo en la ciudad de <br> Santa Fe y me gustan los videojuegos, los deportes de contacto y crear  pagians web  modernas, responsivas y accesibles.
+                    </p>
+                </div>
+
+                
+                <div class="profile__cards">
+
+                    <div class="card">
+                        <img src="HTML5-logo.png" alt="HTML">
+                        <h3>HTML</h3>
+                        <p>Estructura semántica</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="CSS3_logo.svg" alt="CSS">
+                        <h3>CSS</h3>
+                        <p>Responsive y animaciones</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="javascript-logo.jpeg" alt="JavaScript">
+                        <h3>JavaScript</h3>
+                        <p>Interactividad web</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</main>
+
+    <section class="portfolio" id="Portfolio">
+        <div class="portfolio__project-cont">
+            <div class="portfolio__project">
+                <h2 class="portfolio__project-nm"><a href="https://github.com/Nono-st/Vstudio_SF" target="_blank" class="vs">Vstudio_SF(EN-PROCESO)</a>
+                <span class="descr">pagina de  uñas, pestañas  y masajes</span>
+                </h2>
+            </div>
+            <div class="portfolio__project">
+                <h2 class="portfolio__project-nm">PROJECT</h2>
+            </div>
+            <div class="portfolio__project">
+                <h2 class="portfolio__project-nm">PROJECT</h2>
+            </div>
+            <div class="portfolio__project">
+                <h2 class="portfolio__project-nm">PROJECT</h2>
+            </div>
+            <div class="portfolio__project">
+                <h2 class="portfolio__project-nm">PROJECT</h2>
+            </div>
+            <div class="portfolio__project">
+                <h2 class="portfolio__project-nm">PROJECT</h2>
+            </div>
+        </div>
+    </section>
+    <section class="form" id="CONTACT">
+        <h2 class="form__title">CONTACT</h2>
+        <form  
+        class="form__form" 
+        action="https://formspree.io/f/xpqbkjgv"
+        method="post"
+        >
+        
+        <div class="form__input-cont">
+            <label> Nombre
+                <input type="text" name="name" placeholder="John" required>
+            </label>
+        </div>
+        <div class="form__input-cont">
+            <label> Apellido
+                <input type="text" name="apellido"  placeholder="Doe" required>
+            </label>
+        </div>
+        <div class="form__input-cont">
+            <label> E-mail
+                <input type="email" name="email" placeholder="johndoe@gmail.com" required>
+            </label>
+        </div>
+        <div class="form__input-cont">
+            <label> Mensaje
+                <textarea placeholder="Deja tu Mensaje" name="mensaje"></textarea>
+            </label>
+        </div>
+        <div class="form__input-cont">
+            <input type="submit" value="Enviar">
+        </div>
+    </form>
+    </section>
+
+
+    <footer>
+        <strong>Guido </strong> - Copyrigth 2028
+    </footer>
+
+</body>
+</html> 
